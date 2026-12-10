@@ -1,0 +1,133 @@
+{
+  "updated": "2026-12-10T22:40:00Z",
+  "sites": [
+    {
+      "id": "ts-original",
+      "name": "TwoStrangers",
+      "url": "https://twostrangers.pages.dev",
+      "type": [
+        "text"
+      ],
+      "by": "@imadvay",
+      "added": "2026-12-04",
+      "original": true,
+      "desc": {
+        "en": "The original. One stranger, text only.",
+        "pt": "O original. Um estranho, só texto."
+      },
+      "adult": false,
+      "source": "https://x.com/imadvay/status/2128754941787521466",
+      "status": "active"
+    },
+    {
+      "id": "ts-xyz",
+      "name": "two strangers",
+      "url": "https://twostrangers.xyz",
+      "type": [
+        "text"
+      ],
+      "by": "@bahrs_trench",
+      "added": "2026-12-08",
+      "adult": true,
+      "desc": {
+        "en": "Dedicated servers, a near-me mode and reporting.",
+        "pt": "Servidores próprios, modo perto de mim e denúncia."
+      },
+      "original": false,
+      "source": null,
+      "status": "active"
+    },
+    {
+      "id": "ts-net",
+      "name": "Two Strangers",
+      "url": "https://twostrangers.net",
+      "type": [
+        "text",
+        "games"
+      ],
+      "added": "2026-12-09",
+      "desc": {
+        "en": "Chat plus 14 mini-games, from Connect 4 to Sea Battle.",
+        "pt": "Chat com 14 minijogos, de Lig 4 a Batalha Naval."
+      },
+      "by": null,
+      "adult": false,
+      "original": false,
+      "source": null,
+      "status": "active"
+    },
+    {
+      "id": "ts-live",
+      "name": "TWO STRANGERS",
+      "url": "https://twostrangers.live",
+      "type": [
+        "text",
+        "games"
+      ],
+      "added": "2026-12-10",
+      "adult": true,
+      "desc": {
+        "en": "Same icebreaker for both, plus a passport of countries met.",
+        "pt": "Mesmo quebra-gelo pros dois e passaporte de países."
+      },
+      "by": null,
+      "original": false,
+      "source": null,
+      "status": "active"
+    },
+    {
+      "id": "ts-me",
+      "name": "TwoStrangers",
+      "url": "https://twostrangers.me",
+      "type": [
+        "text"
+      ],
+      "added": "2026-12-10",
+      "desc": {
+        "en": "Bare-bones chat. No ads, no logs.",
+        "pt": "Chat mínimo. Sem anúncios, sem registros."
+      },
+      "by": null,
+      "adult": false,
+      "original": false,
+      "source": null,
+      "status": "active"
+    },
+    {
+      "id": "twodrawers",
+      "name": "Two Drawers",
+      "url": "https://twodrawers.com",
+      "type": [
+        "draw"
+      ],
+      "by": "@rdbotato",
+      "added": "2026-12-10",
+      "adult": true,
+      "desc": {
+        "en": "One sheet, two pens, no chat.",
+        "pt": "Uma folha, duas canetas, sem chat."
+      },
+      "original": false,
+      "source": null,
+      "status": "active"
+    },
+    {
+      "id": "holdtogether",
+      "name": "Hold Together",
+      "url": "https://hold-together.fun",
+      "type": [
+        "hold"
+      ],
+      "by": "@codewitheg",
+      "added": "2026-12-10",
+      "desc": {
+        "en": "Both hold a button. One lets go, both lose.",
+        "pt": "Os dois seguram um botão. Um solta, os dois perdem."
+      },
+      "adult": false,
+      "original": false,
+      "source": null,
+      "status": "active"
+    }
+  ]
+}
